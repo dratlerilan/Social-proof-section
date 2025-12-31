@@ -1,0 +1,189 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-family: "League Spartan", sans-serif;
+}
+
+.flex-header{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: 150px auto 70px;
+}
+
+.title{
+    flex-basis: 35%;
+    max-width: 1000px;
+}
+
+.title h1{
+    color: hsl(300, 43%, 22%);
+    margin-top: 0;
+    font-size: 4em;
+    font-weight: 700;
+}
+
+.title p{
+    color: hsl(303, 10%, 53%);
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.5em;
+}
+
+.reviews{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+    max-width: 1000px;
+    justify-content: center;
+    align-content: center;
+    align-items: flex-start;
+}
+
+.review{
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    max-height: 65px;
+    color: hsl(300, 43%, 22%);
+    background-color: hsl(300, 24%, 96%);
+    font-weight: 700;
+    width: 80%;
+    margin: 0.7em;
+    padding: 0.5em 1em 0.5em 2em;
+    border-radius: 10px;
+}
+
+.r1{
+    align-self: flex-start;
+}
+
+.r2{
+    align-self: center;
+}
+
+.r3{
+    align-self: flex-end;
+}
+
+.star{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.5em;
+    margin-right: 2em;
+}
+
+.cards-container{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: 0 auto;
+    min-height: 35vh;
+}
+
+.card{
+    background-color: hsl(300, 43%, 22%);
+    padding: 40px 35px;
+    flex-basis: 32%;
+    border-radius: 10px;
+}
+
+.c1{
+    align-self: flex-start;
+}
+
+.c2{
+    align-self: center;
+}
+
+.c3{
+    align-self: flex-end;
+}
+
+.testimony{
+    font-size: 1.15em;
+    color: hsl(300, 24%, 96%);
+    line-height: 1.5em;
+}
+
+.card-header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 400;
+    gap: 30px;
+}
+
+.card-header img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.card-header h3{
+    color: hsl(300, 24%, 96%);
+    margin: 5px 0 5px;
+}
+
+.Buyer p{
+    color: hsl(333, 80%, 67%);
+    font-weight: 500;
+    margin: 5px 0 5px;
+}
+
+@media (max-width: 1100px){
+
+    .flex-header{
+        width: 90%;
+        margin: 80px auto;
+    }
+    
+    .title{
+        flex-basis: 100%;
+        text-align: center;
+    }
+
+    .title h1{
+        font-size: 3em;
+        flex-basis: 100%;
+        text-align: center;
+    }
+
+    .reviews{
+        flex-basis: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .review{
+        flex-direction: column;
+        margin: 0.3em;
+        min-width: 0;
+        width: 100%;
+        align-self: center;
+    }
+
+    .star{
+        padding-bottom: 1em;
+        margin: 0 auto;
+    }
+
+    .review p{
+        margin: 0 auto;
+    }
+
+    .card{
+        margin-top: 15px;
+    }
+
+    .cards-container{
+        width: 100%;
+        flex-direction: column;
+    }
+
+}
